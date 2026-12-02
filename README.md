@@ -7,7 +7,7 @@ The project provides a complete shopping experience for customers and a dedicate
 ## About This Project
 
 - **Developer:** Hosein Ghodrati
-- **Created:** September 20, 2025
+- **Created:** September 20, 2026
 - **Architecture:** Model-View-Controller (MVC)
 - **Role:** Front-End & Back-End Development
 - **Contact:** hoseinqodrati5@gmail.com
