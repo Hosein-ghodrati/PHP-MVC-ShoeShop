@@ -1,33 +1,48 @@
-# PHP MVC ShoeShop
+# 👟 PHP MVC ShoeShop
 
-A full-stack e-commerce website for selling shoes, developed with PHP and MySQL using the **Model-View-Controller (MVC)** architectural pattern.
+<p align="center">
+  <strong>A Full-Stack E-Commerce Website Built with PHP & MySQL</strong>
+  <br>
+  Developed using the Model-View-Controller (MVC) architectural pattern.
+</p>
 
-The project provides a complete shopping experience for customers and a dedicated administration panel for managing products, categories, and orders.
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-7.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-Responsive-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Architecture-MVC-blue?style=for-the-badge" />
+</p>
 
-## About This Project
+---
 
-- **Developer:** Hosein Ghodrati
-- **Created:** September 20, 2026
-- **Architecture:** Model-View-Controller (MVC)
-- **Role:** Front-End & Back-End Development
-- **Contact:** hoseinqodrati5@gmail.com
+## 📌 About the Project
 
-## Project Overview
+**PHP MVC ShoeShop** is a full-stack e-commerce application designed for selling shoes online. It provides a complete shopping experience for customers alongside an administration dashboard for managing products, categories, and orders.
 
-PHP MVC ShoeShop is an online shoe store designed to demonstrate the development of a dynamic e-commerce application using PHP and MySQL.
+The application follows the **MVC (Model-View-Controller)** architecture to maintain a structured separation between business logic, data management, and the user interface.
 
-The application separates business logic, data management, and user interface through the MVC architecture.
+### Project Information
 
-## Features
+| Detail | Description |
+|---|---|
+| 👨‍💻 Developer | Hosein Ghodrati |
+| 📅 Created | September 20, 2026 |
+| 🏗️ Architecture | MVC |
+| 💼 Role | Front-End & Back-End Development |
+| 📧 Contact | hoseinqodrati5@gmail.com |
 
-### Admin Dashboard
+---
+
+## ✨ Features
+
+### 🛠️ Admin Dashboard
 - Add, edit, and delete products
 - Manage product categories
 - View and manage customer orders
 - Update order statuses
 - Administrator authentication
 
-### User Panel
+### 🛍️ User Panel
 - User registration and login
 - Browse products and categories
 - View recently added products
@@ -35,43 +50,54 @@ The application separates business logic, data management, and user interface th
 - Checkout process
 - Payment functionality
 
-## Technologies Used
+---
+
+## 🖥️ Screenshots
+
+### 🛒 User Interface
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/64f68b63-ce18-4a27-8b62-e9cb78f43ed6" alt="ShoeShop User Interface" width="100%" />
+</p>
+
+### ⚙️ Admin Dashboard
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/907d082b-c2f7-4f12-abe2-07f67a8709fb" alt="ShoeShop Admin Dashboard" width="100%" />
+</p>
+
+---
+
+## 🔐 Demo Login Credentials
+
+Use the following demo accounts to explore the application.
+
+| Account | Username | Password |
+|---|---|---|
+| Admin | `admin` | `123` |
+| User | `user1` | `123456` |
+
+> **Note:** These are demo credentials intended for testing purposes. You can also view or modify the accounts by importing the project database into phpMyAdmin.
+
+---
+
+## 💻 Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Page structure |
-| CSS3 | Styling |
-| Bootstrap | Responsive UI |
+| CSS3 | Styling and layout |
+| Bootstrap | Responsive UI components |
 | JavaScript | Client-side interactions |
-| PHP | Server-side development |
+| PHP | Back-end development |
 | MySQL | Database management |
 | Composer | Dependency management |
 
-## Screenshots
+---
 
-### User Interface
+## ⚙️ Requirements
 
-<img width="1901" height="866" alt="Screenshot 2026-11-13 162322" src="https://github.com/user-attachments/assets/64f68b63-ce18-4a27-8b62-e9cb78f43ed6" />
-
-
-### Admin Dashboard
-
-<img width="1919" height="867" alt="Screenshot 2026-11-13 162307" src="https://github.com/user-attachments/assets/907d082b-c2f7-4f12-abe2-07f67a8709fb" />
-
-## 🔐 Demo Login Credentials
-
-You can use the following accounts to test the application:
-
-### Admin Account
-- **Username:** `admin`
-- **Password:** `123`
-
-### User Account
-- **Username:** `user1`
-- **Password:** `123456`
-
-You can also view or modify the credentials by importing the provided database into phpMyAdmin.
-## Requirements
+Make sure the following tools are installed:
 
 - PHP 7.4 or higher
 - MySQL 5.7 or higher
@@ -79,7 +105,11 @@ You can also view or modify the credentials by importing the provided database i
 - XAMPP or another local PHP development environment
 - A modern web browser
 
-## Installation & Setup
+---
+
+## 🚀 Installation & Setup
+
+Follow these steps to run the project locally.
 
 ### 1. Clone the Repository
 
@@ -87,53 +117,65 @@ You can also view or modify the credentials by importing the provided database i
 git clone https://github.com/Hosein-ghodrati/PHP-MVC-ShoeShop.git
 ```
 
-### 2. Install Dependencies
-
-Navigate to the project directory:
+### 2. Navigate to the Project Directory
 
 ```bash
 cd PHP-MVC-ShoeShop
 ```
 
-Install dependencies:
+### 3. Install Dependencies
 
 ```bash
 composer install
 ```
 
-### 3. Configure the Database
+### 4. Configure the Database
 
-1. Start Apache and MySQL from XAMPP.
-2. Open `http://localhost/phpmyadmin`.
+1. Start Apache and MySQL from the XAMPP Control Panel.
+2. Open phpMyAdmin: `http://localhost/phpmyadmin`.
 3. Create a database named `shop`.
 4. Import the project's SQL database file, if included.
 5. Configure the database connection settings.
 
-### 4. Run the Application
+### 5. Run the Application
 
-Open your browser:
+Open your browser and navigate to:
 
 ```text
 http://localhost/PHP-MVC-ShoeShop/
 ```
 
-## Project Structure
+---
 
-- `admin/` — Administration panel
-- `client/` — Customer-facing application
-- `config/` — Application configuration
-- `assets/` — CSS, JavaScript, and front-end resources
-- `img/` — Image resources
-- `media/` — Media files
-- `index.php` — Application entry point
+## 📂 Project Structure
 
-## Author
-
-**Hosein Ghodrati**
-
-- GitHub: [Hosein-ghodrati](https://github.com/Hosein-ghodrati)
-- Email: hoseinqodrati5@gmail.com
+```text
+PHP-MVC-ShoeShop/
+│
+├── admin/       # Administration panel
+├── client/      # Customer-facing application
+├── config/      # Application configuration
+├── assets/      # CSS, JavaScript and front-end resources
+├── img/         # Image resources
+├── media/       # Media files
+├── index.php    # Application entry point
+├── composer.json
+└── composer.lock
+```
 
 ---
 
-*Developed as a full-stack PHP and MySQL e-commerce project.*
+## 👨‍💻 Author
+
+**Hosein Ghodrati**
+
+- GitHub: [@Hosein-ghodrati](https://github.com/Hosein-ghodrati)
+- Email: [hoseinqodrati5@gmail.com](mailto:hoseinqodrati5@gmail.com)
+
+---
+
+<p align="center">
+  <strong>PHP MVC ShoeShop</strong>
+  <br>
+  Built with ❤️ using PHP and MySQL.
+</p>
