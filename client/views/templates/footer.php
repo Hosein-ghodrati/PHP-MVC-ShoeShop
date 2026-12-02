@@ -97,7 +97,6 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 	<script src="/assets/js/countdown.js"></script>
 	<script src="/assets/js/jquery.magnific-popup.min.js"></script>
 	<script src="/assets/js/owl.carousel.min.js"></script>
-	<!--gmaps Js-->
 
 	<script src="/assets/js/gmaps.min.js"></script>
 	<script src="/assets/js/main.js"></script>
