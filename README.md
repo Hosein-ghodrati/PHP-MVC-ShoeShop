@@ -57,13 +57,14 @@ The application follows the **MVC (Model-View-Controller)** architecture to main
 ### 🛒 User Interface
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/64f68b63-ce18-4a27-8b62-e9cb78f43ed6" alt="ShoeShop User Interface" width="100%" />
+  <img width="1088" height="368" alt="HomePage" src="https://github.com/user-attachments/assets/1fd65c58-b4d0-4e90-b7a6-0d60b842de8a" />
+
 </p>
 
 ### ⚙️ Admin Dashboard
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/907d082b-c2f7-4f12-abe2-07f67a8709fb" alt="ShoeShop Admin Dashboard" width="100%" />
+ <img width="1430" height="487" alt="Admin-Dashboard" src="https://github.com/user-attachments/assets/73f5ca2b-d880-4aae-869d-974177bb4ce8" />
 </p>
 
 ---
