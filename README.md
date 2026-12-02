@@ -58,7 +58,19 @@ The application separates business logic, data management, and user interface th
 
 <img width="1919" height="867" alt="Screenshot 2026-11-13 162307" src="https://github.com/user-attachments/assets/907d082b-c2f7-4f12-abe2-07f67a8709fb" />
 
+## 🔐 Demo Login Credentials
 
+You can use the following accounts to test the application:
+
+### Admin Account
+- **Username:** `admin`
+- **Password:** `123`
+
+### User Account
+- **Username:** `user1`
+- **Password:** `123456`
+
+You can also view or modify the credentials by importing the provided database into phpMyAdmin.
 ## Requirements
 
 - PHP 7.4 or higher
