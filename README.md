@@ -25,7 +25,7 @@ The application follows the **MVC (Model-View-Controller)** architecture to main
 
 | Detail | Description |
 |---|---|
-| 👨‍💻 Developer | Hosein Ghodrati |
+| 👨‍💻 Developer | Hosein Qodrati |
 | 📅 Created | September 20, 2026 |
 | 🏗️ Architecture | MVC |
 | 💼 Role | Front-End & Back-End Development |
